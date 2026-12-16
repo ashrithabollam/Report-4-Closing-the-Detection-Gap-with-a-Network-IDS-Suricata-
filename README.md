@@ -1,7 +1,9 @@
 # SOC Home Lab — Report 4: Closing the Detection Gap with a Network IDS (Suricata)
 
 **Author:** Ashritha Bollam
+
 **Date:** 16th December 2026
+
 **Project type:** Personal cybersecurity home lab (Security Operations Center simulation)
 
 ---
